@@ -1,0 +1,4 @@
+Prompt Version,Avg Latency (s),Avg Input Tokens,Avg Output Tokens,Avg Cost (USD),Valid JSON Rate,Recommended?
+v1,2.1782,22.4,534.6,0.00134322,0.0,No
+v2,1.574,46.4,320.4,0.00081492,0.0,No
+v3,1.0017999999999998,87.4,101.8,0.00028072000000000004,0.8,Yes

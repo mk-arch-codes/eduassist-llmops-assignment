@@ -1,0 +1,275 @@
+question_id,prompt_version,model,start_time,end_time,latency_seconds,status,finish_reason,input_tokens,output_tokens,thinking_tokens,total_tokens,input_cost_usd,output_cost_usd,total_cost_usd,response,valid_json
+q1,v1,gemini-3.5-flash-lite,2026-11-30T18:26:40.088+00:00,2026-11-30T18:26:42.247+00:00,2.159,success,STOP,21,556,0,577,6.3e-06,0.00139,0.0013963,"The main difference between supervised and unsupervised learning lies in **whether the training data is labeled or unlabeled**. 
+
+Here is a breakdown of the key differences:
+
+### 1. Supervised Learning
+* **Definition:** The algorithm is trained on a labeled dataset. This means that every input data point is paired with the correct output (the ""label"" or ""answer"").
+* **How it works:** The model learns the mapping function between the inputs and the outputs. Once trained, it can predict the output for new, unseen data.
+* **Analogy:** Like learning with a teacher who provides flashcards with both the question and the correct answer.
+* **Common Tasks:** 
+  * **Classification:** Predicting a discrete category (e.g., Is this email *Spam* or *Not Spam*?).
+  * **Regression:** Predicting a continuous numerical value (e.g., Predicting a house's *price* based on its size).
+* **Common Algorithms:** Linear Regression, Logistic Regression, Support Vector Machines (SVM), Random Forests, and Neural Networks.
+
+---
+
+### 2. Unsupervised Learning
+* **Definition:** The algorithm is trained on unlabeled data. The system has no explicit instructions or correct answers provided beforehand.
+* **How it works:** The model analyzes the data independently to discover hidden patterns, similarities, or structures (like groupings or reductions in complexity).
+* **Analogy:** Like a child sorting a mixed pile of toy blocks by color or shape without anyone telling them how to do it.
+* **Common Tasks:**
+  * **Clustering:** Grouping similar data points together (e.g., Customer segmentation for marketing).
+  * **Association:** Finding rules that describe large portions of data (e.g., Market basket analysis—""People who buy diapers also tend to buy beer"").
+  * **Dimensionality Reduction:** Simplifying data while keeping the most important information (e.g., Data compression).
+* **Common Algorithms:** K-Means Clustering, Principal Component Analysis (PCA), Hierarchical Clustering, and Apriori algorithm.
+
+---
+
+### Summary Table
+
+| Feature | Supervised Learning | Unsupervised Learning |
+| :--- | :--- | :--- |
+| **Data** | Labeled (Input + Output) | Unlabeled (Input only) |
+| **Goal** | Predict outcomes or classifications | Find hidden patterns or structures |
+| **Feedback** | Direct/Explicit (from the correct labels) | Indirect/Self-discovered |
+| **Complexity** | Generally easier to measure accuracy | Harder to evaluate performance objectively |
+| **Examples** | Spam detection, weather forecasting | Customer grouping, anomaly detection |",False
+q2,v1,gemini-3.5-flash-lite,2026-11-30T18:26:46.253+00:00,2026-11-30T18:26:48.153+00:00,1.901,success,STOP,23,333,0,356,6.9e-06,0.0008325,0.0008394,"**Newton’s Second Law of Motion** states that the acceleration of an object depends on two things: the **net force** acting upon the object and the **mass** of the object. 
+
+In simple terms, it means that heavier objects require more force to move or stop than lighter objects, and the harder you push an object, the faster it will accelerate.
+
+This law is famously represented by the equation:
+$$\boldsymbol{F = m \times a}$$
+
+Where:
+*   **$F$** = Force (measured in Newtons, N)
+*   **$m$** = Mass of the object (measured in kilograms, kg)
+*   **$a$** = Acceleration (measured in meters per second squared, $\text{m/s}^2$)
+
+---
+
+### Example: Pushing a Shopping Cart
+
+Imagine you are at the grocery store:
+
+1.  **Empty Cart (Low Mass):** When the shopping cart is empty, it has a small mass ($m$). If you apply a certain amount of force ($F$) by pushing it, the cart accelerates ($a$) very quickly and easily.
+2.  **Full Cart (High Mass):** Later, the cart is filled with heavy groceries, so its mass ($m$) increases significantly. If you apply that exact same pushing force ($F$) as before, the cart will accelerate ($a$) much more slowly because of its greater mass. 
+
+To make the full cart move just as fast as the empty one, you have to increase your pushing force ($F$) to compensate for the greater mass ($m$).",False
+q3,v1,gemini-3.5-flash-lite,2026-11-30T18:26:52.157+00:00,2026-11-30T18:26:54.196+00:00,2.038,success,STOP,24,594,0,618,7.2e-06,0.001485,0.0014922,"Here is a clear explanation of photosynthesis and its importance:
+
+### **What is Photosynthesis?**
+**Photosynthesis** is the process by which green plants, algae, and some bacteria convert light energy into chemical energy. 
+
+The word comes from Greek: *photo* means ""light,"" and *synthesis* means ""putting together."" Essentially, organisms use sunlight to ""put together"" food.
+
+To make this happen, plants take in three main ingredients from their environment:
+1. **Carbon dioxide ($CO_2$)** from the air (absorbed through tiny pores in their leaves called stomata).
+2. **Water ($H_2O$)** from the soil (absorbed through their roots).
+3. **Sunlight** (captured by a green pigment in their leaves called **chlorophyll**).
+
+Using the energy from the sunlight, the plant transforms these ingredients into two products:
+* **Glucose ($C_6H_{12}O_6$):** A type of sugar that the plant uses as food to grow and carry out its life processes.
+* **Oxygen ($O_2$):** A waste product that is released back into the atmosphere.
+
+**The Simplified Chemical Equation:**
+$$\text{Carbon Dioxide} + \text{Water} + \text{Sunlight} \rightarrow \text{Glucose} + \text{Oxygen}$$
+
+---
+
+### **Why is Photosynthesis Important for Life on Earth?**
+
+Photosynthesis is arguably the most important biological process on Earth for several reasons:
+
+1. **It Produces the Oxygen We Breathe:** 
+   Almost all living organisms—including humans, animals, and many insects—need oxygen to survive. Photosynthesis is the primary source of the oxygen in Earth’s atmosphere. (Fun fact: Phytoplankton in the oceans produce a large majority of this oxygen!)
+
+2. **It Forms the Base of the Food Chain:**
+   Plants are **producers**, meaning they make their own food. Herbivores (plant-eaters) eat plants to get energy, and carnivores (meat-eaters) eat the herbivores. Without photosynthesis, plants would die, and the entire global food web would collapse, starving nearly all life on Earth.
+
+3. **It Removes Carbon Dioxide from the Atmosphere:**
+   Carbon dioxide is a greenhouse gas that traps heat in the atmosphere. By absorbing massive amounts of $CO_2$ during photosynthesis, plants help regulate the Earth's climate and mitigate global warming.
+
+4. **It Provides Fossil Fuels:**
+   The coal, oil, and natural gas we use for energy today are actually the remains of ancient plants and animals that captured and stored energy from the sun via photosynthesis millions of years ago. 
+
+**Summary:** 
+Without photosynthesis, the Earth would run out of food and breathable air, and life as we know it would cease to exist.",False
+q4,v1,gemini-3.5-flash-lite,2026-11-30T18:26:58.201+00:00,2026-11-30T18:27:00.261+00:00,2.06,success,STOP,23,509,0,532,6.9e-06,0.0012725,0.0012794,"The time complexity of binary search is **$O(\log n)$** (logarithmic time), where $n$ is the number of elements in the sorted array. 
+
+Here is why:
+
+### 1. The Halving Process
+Binary search only works on **sorted** data. At each step of the algorithm, it looks at the middle element of the array:
+* If the middle element is the target, the search is finished.
+* If the target is smaller than the middle element, the algorithm discards the entire right half of the array.
+* If the target is larger than the middle element, it discards the entire left half.
+
+By doing this, the algorithm **cuts the search space in half** with every single comparison.
+
+### 2. Mathematical Explanation
+Let's see how many steps ($k$) it takes to reduce an array of size $n$ down to just $1$ element:
+* After **1 step**, the remaining elements = $\frac{n}{2}$
+* After **2 steps**, the remaining elements = $\frac{n}{4}$ (or $\frac{n}{2^2}$)
+* After **3 steps**, the remaining elements = $\frac{n}{8}$ (or $\frac{n}{2^3}$)
+* ...
+* After **$k$ steps**, the remaining elements = $\frac{n}{2^k}$
+
+In the worst-case scenario, the search continues until only $1$ element is left:
+$$\frac{n}{2^k} = 1$$
+
+To solve for $k$ (the number of steps/operations), multiply both sides by $2^k$:
+$$n = 2^k$$
+
+Now, take the base-2 logarithm ($\log_2$) of both sides:
+$$k = \log_2 n$$
+
+### Conclusion
+Because the number of operations grows proportionally to the logarithm of the input size, the time complexity is **$O(\log n)$**. 
+
+*Example:* If your array has **1,000,000** elements, a linear search might take up to 1,000,000 steps. Binary search, however, will find the element in a maximum of just **20 steps** ($\log_2 1,000,000 \approx 20$), which makes it extremely fast for large datasets.",False
+q5,v1,gemini-3.5-flash-lite,2026-11-30T18:27:04.266+00:00,2026-11-30T18:27:07.000+00:00,2.733,success,STOP,21,681,0,702,6.3e-06,0.0017025,0.0017088000000000001,"The French Revolution (1789–1799) was caused by a combination of long-term deep-seated grievances and short-term crises. Historians generally group the main causes into several key categories:
+
+### 1. Social Inequality (The Estates System)
+France's population was divided by law into three rigid social classes called **Estates**:
+*   **The First Estate (The Clergy):** Owned about 10% of the land, made up less than 1% of the population, and paid virtually no taxes.
+*   **The Second Estate (The Nobility):** Made up about 2% of the population, owned roughly 25% of the land, held top positions in government and the military, and paid almost no taxes.
+*   **The Third Estate (Everyone Else):** Comprised roughly 97% of the population, including wealthy merchants, lawyers (the *bourgeoisie*), urban workers, and peasants. They bore the overwhelming burden of taxation, had few political rights, and deeply resented the privileges of the first two estates.
+
+### 2. Economic Crisis and Financial Ruin
+France was essentially bankrupt by the late 1780s due to several financial blunders:
+*   **Costly Wars:** The French monarchy spent immense fortunes funding the American Revolution to spite Great Britain, adding to mountains of debt already accumulated from previous conflicts like the Seven Years' War.
+*   **Royal Extravagance:** King Louis XVI and Queen Marie Antoinette lived luxuriously at the Palace of Versailles, which alienated the starving public.
+*   **Bad Harvests and Famine:** In the late 1780s, severe droughts, unseasonal weather, and floods ruined crops. This caused the price of bread (the staple food of the common people) to skyrocket, leading to widespread starvation, bread riots, and anger directed at the government.
+
+### 3. Influence of the Enlightenment
+During the 18th century, the **Enlightenment** swept through Europe. Thinkers like Voltaire, Rousseau, and Montesquieu questioned traditional authority, the divine right of kings, and the absolute power of the Catholic Church. They advocated for liberty, equality, democracy, and the separation of powers. Educated members of the Third Estate (especially the middle class) used these new ideas to challenge the unfairness of the *Ancien Régime* (the old regime).
+
+### 4. Weak Leadership and Political Stalemate
+King Louis XVI was widely viewed as indecisive, weak, and out of touch with the struggles of ordinary people. Desperate for money to solve the financial crisis, the King was eventually forced to call a meeting of the **Estates-General** (an assembly representing the three estates) in May 1789—the first time it had met in 175 years. 
+
+A major political argument immediately arose over voting: traditionally, each Estate got only *one* vote total, meaning the First and Second Estates could always outvote the 97% majority of the Third Estate two-to-one. Frustrated by the stalemate, the Third Estate broke away, declared themselves the **National Assembly**, and demanded a constitutional government, igniting the revolution.",False
+q1,v2,gemini-3.5-flash-lite,2026-11-30T18:27:11.191+00:00,2026-11-30T18:27:12.690+00:00,1.499,success,STOP,45,259,0,304,1.3500000000000001e-05,0.0006475000000000001,0.000661,"As an academic assistant, here is a clear and concise breakdown of the differences between supervised and unsupervised learning:
+
+*   **Supervised Learning** uses **labeled data**. This means that for every input data point, the correct answer (the ""label"") is already provided to the algorithm. 
+    *   *Goal:* To learn a rule that maps inputs to the correct outputs.
+    *   *Analogy:* Learning with a teacher who corrects your mistakes.
+    *   *Common Examples:* Spam detection (emails labeled as ""spam"" or ""not spam"") and predicting house prices based on past sales data.
+
+*   **Unsupervised Learning** uses **unlabeled data**. The algorithm is given data without any pre-existing answers or labels and must figure out the structure on its own.
+    *   *Goal:* To discover hidden patterns, similarities, or groupings in the data.
+    *   *Analogy:* Exploring a new subject on your own without a textbook answer key.
+    *   *Common Examples:* Customer segmentation (grouping similar shoppers together for marketing) and anomaly detection (finding fraudulent credit card transactions).
+
+**In short:** Supervised learning learns from **examples with answers**, while unsupervised learning finds **hidden patterns without answers**.",False
+q2,v2,gemini-3.5-flash-lite,2026-11-30T18:27:16.692+00:00,2026-11-30T18:27:18.461+00:00,1.769,success,STOP,47,304,0,351,1.4099999999999999e-05,0.00076,0.0007741,"**Newton's Second Law of Motion** states that the acceleration of an object depends upon two variables: the net force acting on the object and the mass of the object. 
+
+In simple terms, **Force equals mass times acceleration ($F = ma$)**. 
+
+*   **Force ($F$):** A push or a pull on an object. The more force you apply, the faster the object will speed up.
+*   **Mass ($m$):** How much matter is in an object (how ""heavy"" it is in a sense). Objects with more mass are harder to speed up or slow down.
+*   **Acceleration ($m$):** How quickly the object changes its speed or direction (speeds up).
+
+### Example: Pushing a Shopping Cart
+
+Imagine you are at the grocery store:
+
+1.  **Empty Cart (Low Mass):** If the shopping cart is empty, it has a small mass. If you give it a small push (force), it accelerates (speeds up) very quickly.
+2.  **Full Cart (High Mass):** If the cart is piled high with heavy groceries, its mass is much larger. If you use that same small push, the cart will barely move because the large mass resists acceleration. To make the full cart accelerate at the same rate as the empty cart, you have to apply a much **greater force**. 
+
+In short: **Heavy things need more force to move them than light things.**",False
+q3,v2,gemini-3.5-flash-lite,2026-11-30T18:27:22.468+00:00,2026-11-30T18:27:23.969+00:00,1.501,success,STOP,48,327,0,375,1.44e-05,0.0008175,0.0008319,"**What is photosynthesis?**
+
+Photosynthesis is the chemical process that plants, algae, and some bacteria use to turn sunlight into food. During this process, these organisms take in three main ingredients from their environment:
+1. **Sunlight** (absorbed by a green pigment called chlorophyll)
+2. **Carbon dioxide** (absorbed from the air)
+3. **Water** (absorbed from the soil through the roots)
+
+Using the energy from the sun, they convert these ingredients into **glucose** (a type of sugar that the plant uses for energy and growth) and release **oxygen** as a byproduct. 
+
+You can think of it like this simple equation:
+$$\text{Sunlight} + \text{Carbon Dioxide} + \text{Water} \rightarrow \text{Glucose} + \text{Oxygen}$$
+
+---
+
+**Why is it important for life on Earth?**
+
+Photosynthesis is crucial for life for two main reasons:
+
+1. **It produces the oxygen we breathe:** Almost all living organisms, including humans and animals, need oxygen to survive. Photosynthesis is the primary source of the oxygen in Earth's atmosphere.
+2. **It forms the base of the food chain:** Plants are ""producers,"" meaning they make their own food using sunlight. Herbivores eat plants, and carnivores eat other animals. Without photosynthesis, plants would die, and the entire food chain—ultimately leading to humans—would collapse. 
+
+In short, photosynthesis fuels almost all life on Earth by providing both the air we breathe and the energy found in our food.",False
+q4,v2,gemini-3.5-flash-lite,2026-11-30T18:27:27.974+00:00,2026-11-30T18:27:29.049+00:00,1.074,success,STOP,47,216,0,263,1.4099999999999999e-05,0.00054,0.0005541,"The time complexity of binary search is **$O(\log n)$** (logarithmic time). 
+
+Here is why:
+
+1. **How it works:** Binary search only works on sorted lists. At every step, it looks at the middle element of the search range. 
+2. **Eliminating half the data:** If the middle element isn't the target, the algorithm compares it to the target and eliminates **half** of the remaining data (either the left half or the right half).
+3. **Counting the steps:** Because the size of the data is cut in half with each step, the number of steps required to find the element (or determine it isn't there) grows very slowly. For example, if you have 1,000 items, binary search takes a maximum of only 10 steps to find your item ($\log_2 1000 \approx 10$). 
+
+In short, because the problem size is divided by 2 in each step, the time complexity is logarithmic.",False
+q5,v2,gemini-3.5-flash-lite,2026-11-30T18:27:33.055+00:00,2026-11-30T18:27:35.081+00:00,2.027,success,STOP,45,496,0,541,1.3500000000000001e-05,0.00124,0.0012535,"The French Revolution (1789–1799) was caused by a combination of long-term social, economic, and political problems, triggered by an immediate financial crisis. 
+
+Here are the main causes broken down simply:
+
+**1. Extreme Social Inequality (The Estates System)**
+French society was divided into three strict social classes called Estates:
+*   **The First Estate:** The clergy (church leaders). They owned a lot of land and paid almost no taxes.
+*   **The Second Estate:** The nobility (wealthy aristocrats). They held top government and military jobs and also paid almost no taxes.
+*   **The Third Estate:** Everyone else—made up of wealthy merchants, lawyers, city workers, and poor peasants. This group made up about 98% of the population, did most of the work, and paid almost all of the taxes. They had no political power and deeply resented the unfair privileges of the first two estates.
+
+**2. Severe Financial Crisis**
+France was deeply in debt. This was caused by:
+*   Fighter wars, especially funding the American Revolution against Great Britain, which bankrupted the royal treasury.
+*   Extravagant and luxurious spending by King Louis XVI and Queen Marie Antoinette at the Palace of Versailles.
+
+**3. Food Shortages and Famine**
+In the years leading up to 1789, a series of severe droughts, harsh winters, and crop failures led to a massive shortage of food, particularly bread (the main diet of the poor). Prices skyrocketed, leaving common people starving and desperate.
+
+**4. The Influence of the Enlightenment**
+New ideas from the Enlightenment philosophers (like Voltaire and Rousseau) spread among the educated middle class (the *bourgeoisie*). People began to question the absolute power of the king, the divine right of monarchs, and the authority of the Catholic Church. They wanted a society based on reason, equality, and liberty.
+
+**The Spark:**
+By 1789, King Louis XVI was completely out of money and was forced to call a meeting of the **Estates-General** (an assembly of all three classes) to approve new taxes. Because the First and Second Estates always outvoted the Third Estate two-to-one, the Third Estate broke away, declared themselves the National Assembly, and demanded a constitution—igniting the revolution.",False
+q1,v3,gemini-3.5-flash-lite,2026-11-30T18:27:39.162+00:00,2026-11-30T18:27:40.181+00:00,1.019,success,STOP,86,109,0,195,2.58e-05,0.0002725,0.0002983,"{
+  ""answer"": ""Supervised learning uses labeled data to train models to predict outcomes or classify data, whereas unsupervised learning uses unlabeled data to discover hidden patterns, structures, or groupings within the dataset."",
+  ""confidence"": ""high"",
+  ""key_points"": [
+    ""Supervised learning requires labeled training data."",
+    ""Unsupervised learning works with unlabeled data."",
+    ""Supervised learning focuses on prediction and classification."",
+    ""Unsupervised learning focuses on clustering and association.""
+  ]
+}",True
+q2,v3,gemini-3.5-flash-lite,2026-11-30T18:27:44.187+00:00,2026-11-30T18:27:45.246+00:00,1.059,empty: RECITATION,RECITATION,88,0,0,88,2.6399999999999998e-05,0.0,2.6399999999999998e-05,,False
+q3,v3,gemini-3.5-flash-lite,2026-11-30T18:27:49.251+00:00,2026-11-30T18:27:50.230+00:00,0.979,success,STOP,89,146,0,235,2.67e-05,0.000365,0.0003917,"{
+  ""answer"": ""Photosynthesis is the biological process by which green plants, algae, and some bacteria convert light energy into chemical energy, using sunlight, water, and carbon dioxide to produce glucose and oxygen. It is vital for life on Earth because it produces the oxygen required by most living organisms for respiration and forms the foundation of nearly all global food webs."",
+  ""confidence"": ""high"",
+  ""key_points"": [
+    ""Converts light energy into chemical energy"",
+    ""Uses sunlight, water, and carbon dioxide to produce glucose and oxygen"",
+    ""Provides the oxygen necessary for aerobic respiration"",
+    ""Forms the base of the global food chain""
+  ]
+}",True
+q4,v3,gemini-3.5-flash-lite,2026-11-30T18:27:54.234+00:00,2026-11-30T18:27:55.211+00:00,0.977,success,STOP,88,122,0,210,2.6399999999999998e-05,0.000305,0.0003314,"{
+  ""answer"": ""The time complexity of binary search is O(log n) because the algorithm divides the search space in half with each iteration or recursive step. Consequently, the maximum number of operations required to find an element (or determine it is absent) is proportional to the logarithm base 2 of the number of elements in the array."",
+  ""confidence"": ""high"",
+  ""key_points"": [
+    ""Time complexity is O(log n)"",
+    ""Search space is halved at each step"",
+    ""Requires a sorted dataset""
+  ]
+}",True
+q5,v3,gemini-3.5-flash-lite,2026-11-30T18:27:59.217+00:00,2026-11-30T18:28:00.192+00:00,0.975,success,STOP,86,132,0,218,2.58e-05,0.00033,0.0003558,"{
+  ""answer"": ""The main causes of the French Revolution included profound social inequality enforced by the feudal system (the Estates-General), severe financial crisis driven by royal overspending and costly foreign wars, widespread famine and food shortages, and the influence of Enlightenment ideas that challenged the absolute monarchy and divine right of kings."",
+  ""confidence"": ""high"",
+  ""key_points"": [
+    ""Inequality of the Three Estates system"",
+    ""National financial crisis and heavy taxation of the commoners"",
+    ""Enlightenment philosophy promoting liberty and equality"",
+    ""Food shortages and agrarian crises""
+  ]
+}",True
